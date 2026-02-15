@@ -1,4 +1,4 @@
-@import url(http://fonts.googleapis.com/css?family=Droid+Sans:400,700);
+@import url("https://fonts.googleapis.com/css?family=Droid+Sans:400,700&display=swap");
 
 * { padding: 0; margin: 0; }
 
@@ -10,6 +10,7 @@ body, html
 	font-weight: 700;
 	color: #ff6;
 	background-color: #000;
+	background-image: url("../images/starsBackground.jpg");
 	overflow: hidden;
 	background-size: cover
 }
